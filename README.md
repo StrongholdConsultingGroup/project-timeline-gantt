@@ -57,3 +57,4 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | 1.1 | December 2026 | New Fixed finish column (start and end dates can drive a bar, for portfolio views). Bars have a small gap between rows. Fixed: a task with 0% complete no longer shows a dark "done" block at its start. |
 | 1.2 | December 2026 | New Quarters timeline view (15 years across, with the year above each Q1). |
 | 1.3 | December 2026 | Settings: Colour bars by progress (Yes/No) for timing-only views. ReadMe and How To: four ways to use the tool, and Paste Special > Values guidance. |
+| 1.4 | December 2026 | Timeline header: years (Months and Quarters views) and months (Days and Weeks views) now show as shaded bands that span their columns, with a dark line at each new year. Months view starts at a quarter, Quarters view at January. |
