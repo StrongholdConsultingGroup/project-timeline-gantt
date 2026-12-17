@@ -20,6 +20,7 @@ Click a file name to download it. These links always give the newest version.
 - **Dynamic:** change one duration and every task after it moves; weekends and your holidays are skipped. Successors list automatically, and a task waiting on an unfinished predecessor says so.
 - **Timeline** in days, weeks or months, with today highlighted, month lines and big milestone diamonds.
 - **Baseline and progress:** % complete shades each bar, a line shows the baseline, and Days late counts the slip.
+- **Portfolio view:** one project per row with a typed start (Start no earlier than) and a Fixed finish date, Duration left blank, to see several projects' timelines together.
 - **Milestone View:** level-1 phases and every milestone by month on one page, for steering committees.
 
 Every file has a **ReadMe** tab, a step-by-step **How To** tab, a choice of colour scheme and entry-cell colour, column labels (required, optional, if needed, automatic), notes on every column heading, and protected sheets so only entry cells can be typed in (no password).
@@ -44,3 +45,4 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | Version | Date | Notes |
 |---|---|---|
 | 1.0 | December 2026 | First release. |
+| 1.1 | December 2026 | New Fixed finish column (start and end dates can drive a bar, for portfolio views). Bars have a small gap between rows. Fixed: a task with 0% complete no longer shows a dark "done" block at its start. |
