@@ -60,3 +60,4 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | 1.4 | December 2026 | Timeline header: years (Months and Quarters views) and months (Days and Weeks views) now show as shaded bands that span their columns, with a dark line at each new year. Months view starts at a quarter, Quarters view at January. |
 | 1.4 fix | December 2026 | Fixed: month and year divider lines and the baseline line under each bar now draw (they were missing in Excel). Year lines show in every view and run through the bars. |
 | 1.4 fix 2 | December 2026 | Days and Weeks views: month names now sit in the column headings where each month starts (the shaded band only appears in Months and Quarters views, where it lines up with whole years). |
+| 1.4 fix 3 | December 2026 | Legend is now a single compact picture above the timeline, with space between it and the year band. Month lines are lighter so the black new-year line stands out. |
