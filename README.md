@@ -1,0 +1,46 @@
+# Project Timeline (Gantt)
+
+A dynamic Gantt chart in plain Excel. Type tasks, their level, durations and predecessors: WBS numbers, dates, summary bars, milestones and the timeline draw themselves.
+
+A free tool from **[Stronghold Consulting Group](https://strongholdconsulting.group/)**. No macros, licensed under CC BY 4.0.
+
+## Downloads
+
+Click a file name to download it. These links always give the newest version.
+
+| File | What it is |
+|---|---|
+| [`Project_Timeline_Gantt_BLANK.xlsx`](https://github.com/StrongholdConsultingGroup/project-timeline-gantt/raw/main/Project_Timeline_Gantt_BLANK.xlsx) | Empty file: start here |
+| [`Project_Timeline_Gantt_EXAMPLE.xlsx`](https://github.com/StrongholdConsultingGroup/project-timeline-gantt/raw/main/Project_Timeline_Gantt_EXAMPLE.xlsx) | The same file filled in with a fictional plant control system upgrade, to explore |
+
+## What it does
+
+- **Like MS Project:** columns in MS Project's order, and predecessors in the same style: 5, 5+3 (lag), 5-2 (lead) or 5,7.
+- **Automatic WBS** up to five levels; any row with deeper rows under it becomes a summary that rolls up dates and % complete.
+- **Dynamic:** change one duration and every task after it moves; weekends and your holidays are skipped. Successors list automatically, and a task waiting on an unfinished predecessor says so.
+- **Timeline** in days, weeks or months, with today highlighted, month lines and big milestone diamonds.
+- **Baseline and progress:** % complete shades each bar, a line shows the baseline, and Days late counts the slip.
+- **Milestone View:** level-1 phases and every milestone by month on one page, for steering committees.
+
+Every file has a **ReadMe** tab, a step-by-step **How To** tab, a choice of colour scheme and entry-cell colour, column labels (required, optional, if needed, automatic), notes on every column heading, and protected sheets so only entry cells can be typed in (no password).
+
+## Requirements
+
+Microsoft 365, or Excel 2021 or later, on Windows or Mac. Excel for the web works for viewing and typing. No macros, nothing to install.
+
+## Quick start
+
+1. Download `Project_Timeline_Gantt_BLANK.xlsx`.
+2. Open it and follow the **How To** tab.
+
+## Licence
+
+© 2026 Stronghold Consulting Group. Created by Marshall Stawart.
+
+Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/). You may use, share and adapt these files, including commercially, if you credit Stronghold Consulting Group, link to the licence, and say if you made changes. The files are provided as is, without warranty.
+
+## Version history
+
+| Version | Date | Notes |
+|---|---|---|
+| 1.0 | December 2026 | First release. |
