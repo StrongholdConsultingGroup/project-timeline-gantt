@@ -25,6 +25,15 @@ Click a file name to download it. These links always give the newest version.
 
 Every file has a **ReadMe** tab, a step-by-step **How To** tab, a choice of colour scheme and entry-cell colour, column labels (required, optional, if needed, automatic), notes on every column heading, and protected sheets so only entry cells can be typed in (no password).
 
+## Four ways to use it
+
+1. **Project with phases.** Level 1 rows are phases (Design, Build, Test) with no dates of their own; they become summary bars over the rows beneath. Level 2 rows are tasks with a Duration and Predecessors (5, 5+3 or 5,7). Gates are Type = Milestone with 0 days. The Milestone View shows phases and milestones on one page.
+2. **Simple project, no phases.** Every row at Level 1: tasks with a Duration and Predecessors, milestones with 0 days.
+3. **Program of several projects.** Level 1 rows are the projects; Level 2 rows under each are its phases, key tasks or milestones, so each project rolls up to one bar. Link across projects with Predecessors. Where a project only has agreed dates, use Start no earlier than and Fixed finish instead of durations.
+4. **Portfolio timeline (dates only).** One row per project, all at Level 1, Duration blank. Type the start in **Start no earlier than** and the end in **Fixed finish**. Put the earliest start in Settings > Project start date, choose **Quarters** or **Months**, and set **Colour bars by progress = No** so the bars show timing only. Blank rows between groups are fine.
+
+**Copying data in:** always use **Paste Special > Values** (Ctrl+Alt+V, V, Enter). A normal paste brings the other file's formatting and named settings, and Excel asks "The name ... already exists" (click Yes to All). Type dates, not formulas, in the table: a formula typed into a table column fills the whole column (click the lightning-bolt icon > Undo Calculated Column).
+
 ## Requirements
 
 Microsoft 365, or Excel 2021 or later, on Windows or Mac. Excel for the web works for viewing and typing. No macros, nothing to install.
@@ -47,3 +56,4 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | 1.0 | December 2026 | First release. |
 | 1.1 | December 2026 | New Fixed finish column (start and end dates can drive a bar, for portfolio views). Bars have a small gap between rows. Fixed: a task with 0% complete no longer shows a dark "done" block at its start. |
 | 1.2 | December 2026 | New Quarters timeline view (15 years across, with the year above each Q1). |
+| 1.3 | December 2026 | Settings: Colour bars by progress (Yes/No) for timing-only views. ReadMe and How To: four ways to use the tool, and Paste Special > Values guidance. |
