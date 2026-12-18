@@ -1,5 +1,7 @@
 # Project Timeline (Gantt)
 
+**Current version:** 1.5 (2026-12-17). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
+
 A dynamic Gantt chart in plain Excel. Type tasks, their level, durations and predecessors: WBS numbers, dates, summary bars, milestones and the timeline draw themselves.
 
 A free tool from **[Stronghold Consulting Group](https://strongholdconsulting.group/)**. No macros, licensed under CC BY 4.0.
@@ -62,3 +64,5 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | 1.4 fix 2 | December 2026 | Days and Weeks views: month names now sit in the column headings where each month starts (the shaded band only appears in Months and Quarters views, where it lines up with whole years). |
 | 1.4 fix 3 | December 2026 | Legend is now a single compact picture above the timeline, with space between it and the year band. Month lines are lighter so the black new-year line stands out. |
 | 1.4 fix 4 | December 2026 | Months and Quarters views: each year is one boxed, shaded block with the year centred across it, and the year line runs from the band down through the bars. Both views now start in January. |
+
+| 1.5 | 2026-12-17 | Year blocks line up with the year line in Months and Quarters views (also when no start date is set), in one band row right above the months. Help text under the title on one line. Holiday calendars for Alberta, Quebec, Massachusetts, Ohio, Rhode Island and Virginia (2026 to 2030) on a new Holidays tab: pick one or two on Settings and add your own days off. New VERSION section on the ReadMe. |
