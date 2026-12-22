@@ -1,6 +1,6 @@
 # Project Timeline (Gantt)
 
-**Current version:** 1.6.6 (2026-12-22). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
+**Current version:** 1.6.7 (2026-12-22). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
 
 A dynamic Gantt chart in plain Excel. Type tasks, their level, durations and predecessors: WBS numbers, dates, summary bars, milestones and the timeline draw themselves.
 
@@ -73,3 +73,4 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | 1.6.4 | 2026-12-22 | Rows can now be inserted above the first task: formulas, colours and drop-downs all include the new row. Instructions simplified: insert, copy any neighbouring task row, Paste, type over. |
 | 1.6.5 | 2026-12-22 | New Phase type for heading rows. A Phase with no rows under it is flagged red, as is a milestone or gate with rows under it. |
 | 1.6.6 | 2026-12-22 | Predecessors, Start no earlier than and Fixed finish typed on a phase row now turn red: phases take their dates from the rows under them, so these belong on the first task of the phase. |
+| 1.6.7 | 2026-12-22 | How To rewritten for building the plan: what makes a row blue and why to outline phases first, Gates for decisions inside a phase, links on tasks not phases, adding a row anywhere (including above the first task) step by step, and adding at the end. |
