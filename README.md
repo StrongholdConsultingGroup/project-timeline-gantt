@@ -1,6 +1,6 @@
 # Project Timeline (Gantt)
 
-**Current version:** 1.6 (2026-12-22). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
+**Current version:** 1.6.1 (2026-12-22). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
 
 A dynamic Gantt chart in plain Excel. Type tasks, their level, durations and predecessors: WBS numbers, dates, summary bars, milestones and the timeline draw themselves.
 
@@ -17,7 +17,7 @@ Click a file name to download it. These links always give the newest version.
 
 ## What it does
 
-- **Like MS Project:** columns in MS Project's order, and predecessors in the same style: 5, 5+3 (lag), 5-2 (lead) or 5,7. Each task keeps a fixed ID, so you can add tasks in the middle (copy a row, Insert Copied Cells) without breaking any links.
+- **Like MS Project:** columns in MS Project's order, and predecessors in the same style: 5, 5+3 (lag), 5-2 (lead) or 5,7. Each task keeps a fixed ID, so you can add tasks in the middle (insert a row, then paste the formulas from the row above) without breaking any links.
 - **Automatic WBS** up to five levels; any row with deeper rows under it becomes a summary that rolls up dates and % complete.
 - **Dynamic:** change one duration and every task after it moves; weekends and public holidays are skipped (Alberta, Quebec, Massachusetts, Ohio, Rhode Island or Virginia calendars, plus your own days off). Successors list automatically, and a task waiting on an unfinished predecessor says so.
 - **Timeline** in days, weeks, months or quarters (each year shown as one labelled block), with today highlighted, month lines and big milestone diamonds.
@@ -67,3 +67,4 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 
 | 1.5 | 2026-12-17 | Year blocks line up with the year line in Months and Quarters views (also when no start date is set), in one band row right above the months. Help text under the title on one line. Holiday calendars for Alberta, Quebec, Massachusetts, Ohio, Rhode Island and Virginia (2026 to 2030) on a new Holidays tab: pick one or two on Settings and add your own days off. New VERSION section on the ReadMe. |
 | 1.6 | 2026-12-22 | Rows can be added in the middle of the plan, like MS Project: each task now keeps a fixed ID (filled in 1 to 150) that never changes when rows move, and predecessors look tasks up by ID. Copy a row and use Insert Copied Cells; the next free ID shows above the table. New red flags for a duplicate or missing ID, a predecessor ID that does not exist, and a row typed without its formulas. |
+| 1.6.1 | 2026-12-22 | Fix: WBS numbers and summary rows now stay right when a row is inserted directly above or below them (rows no longer point at the old neighbouring row). Insert instructions corrected for Excel: Insert a row, then copy the row above and Paste Special > Formulas (Excel does not allow Insert Copied Cells in a table). Next free ID now in orange above the table. |
