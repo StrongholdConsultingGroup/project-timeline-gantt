@@ -1,6 +1,6 @@
 # Project Timeline (Gantt)
 
-**Current version:** 1.6.7 (2026-12-22). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
+**Current version:** 1.6.8 (2026-12-22). Each file shows its version, release date and what changed on the ReadMe tab (VERSION section).
 
 A dynamic Gantt chart in plain Excel. Type tasks, their level, durations and predecessors: WBS numbers, dates, summary bars, milestones and the timeline draw themselves.
 
@@ -17,7 +17,7 @@ Click a file name to download it. These links always give the newest version.
 
 ## What it does
 
-- **Like MS Project:** columns in MS Project's order, and predecessors in the same style: 5, 5+3 (lag), 5-2 (lead) or 5,7. Each task keeps a fixed ID, so you can add tasks in the middle (insert a row, copy a neighbouring task row, paste, type over) without breaking any links.
+- **Like MS Project:** columns in MS Project's order, and predecessors in the same style: 5, 5+3 (lag), 5-2 (lead) or 5,7. Each task keeps a fixed ID, so you can add tasks in the middle (right-click the row that should end up below > Insert, copy any task row, paste into the blank row, type over) without breaking any links.
 - **Automatic WBS** up to five levels; any row with deeper rows under it becomes a summary that rolls up dates and % complete.
 - **Dynamic:** change one duration and every task after it moves; weekends and public holidays are skipped (Alberta, Quebec, Massachusetts, Ohio, Rhode Island or Virginia calendars, plus your own days off). Successors list automatically, and a task waiting on an unfinished predecessor says so.
 - **Timeline** in days, weeks, months or quarters (each year shown as one labelled block), with today highlighted, month lines and big milestone diamonds.
@@ -74,3 +74,4 @@ Licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](http
 | 1.6.5 | 2026-12-22 | New Phase type for heading rows. A Phase with no rows under it is flagged red, as is a milestone or gate with rows under it. |
 | 1.6.6 | 2026-12-22 | Predecessors, Start no earlier than and Fixed finish typed on a phase row now turn red: phases take their dates from the rows under them, so these belong on the first task of the phase. |
 | 1.6.7 | 2026-12-22 | How To rewritten for building the plan: what makes a row blue and why to outline phases first, Gates for decisions inside a phase, links on tasks not phases, adding a row anywhere (including above the first task) step by step, and adding at the end. |
+| 1.6.8 | 2026-12-22 | Fix: inserting a blank row directly under a phase no longer causes a circular reference (the phase now finds the row below it by position). Insert steps reworded: right-click the row number of the task that should end up below the new row > Insert; copy any task row; paste into the blank row; type over it. |
