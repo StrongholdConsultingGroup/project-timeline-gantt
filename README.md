@@ -25,7 +25,7 @@ Click a file name to download it. These links always give the newest version.
 - **Portfolio view:** one project per row with a typed start (Start no earlier than) and a Fixed finish date, Duration left blank, to see several projects' timelines together.
 - **Milestone View:** level-1 phases and every milestone by month on one page, for steering committees.
 
-Every file has a **ReadMe** tab, a step-by-step **How To** tab, a choice of colour scheme and entry-cell colour, column labels (required, optional, if needed, automatic), notes on every column heading, and protected sheets so only entry cells can be typed in (no password).
+Every file has a **ReadMe** tab, a step-by-step **How To** tab, a choice of colour scheme and entry-cell colour, column labels (required, optional, if needed, automatic), notes on every column heading, an open Schedule tab (insert, delete and format rows freely; a typed-over formula turns its row red), and protected guide and settings tabs (no password).
 
 ## Four ways to use it
 
